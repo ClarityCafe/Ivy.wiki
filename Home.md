@@ -5,7 +5,7 @@ Welcome to Ivy's Wiki. Here you can find resources how to launch Ivy, and custom
 
 Here's some articles for you to get started:
 
-- Setting up Ivy
+- [Setting up Ivy](https://github.com/ProjectMonika/Ivy/wiki/Setting-up-Ivy)
 - Using Ivy with Docker
 
 ## Customizing Ivy
