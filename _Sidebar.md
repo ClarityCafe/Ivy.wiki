@@ -1,2 +1,2 @@
-- [Getting Started](#)
+- [Getting Started](https://github.com/ProjectMonika/Ivy/wiki/Setting-up-Ivy)
 - [Adding custom datasets](#)
