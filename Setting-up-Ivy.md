@@ -17,5 +17,26 @@ Keep in mind you'll need a powerful computer to compile the model! We don't reco
 
 ### Compiling the Dataset
 
-TBA
+Compiling the dataset requires a enormous specification to train the chatbot. However, this can speed up if you use Cloud TPUs for AI training or using a powerful GPU.
 
+to train the chatbot, clone Fern first.
+
+```
+$ git clone https://github.com/ProjectMonika/Fern
+```
+
+Copy Fern to Data inside `ChatLearner`.
+
+```
+$ cp -vRf Fern/* ChatLearner/Data/*
+```
+
+Make sure your `PYTHONPATH` is set to either 3.6 or 3.7 CPython versions. Once done, run the trainer.
+
+```
+cd chatbot
+python bottrainer.py
+```
+Finally, check if these files exist:
+- `basic.data-00000-of-00001`
+- `basic.index`
