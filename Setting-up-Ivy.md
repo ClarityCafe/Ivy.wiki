@@ -25,10 +25,11 @@ to train the chatbot, clone Fern first.
 $ git clone https://github.com/ProjectMonika/Fern
 ```
 
-Copy Fern to Data inside `ChatLearner`.
+Copy Fern to Data inside `resources`.
 
 ```
-$ cp -vRf Fern/* ChatLearner/Data/*
+$ cp -vRf Fern/Corpus/* resources/corpus
+$ cp -vRf Fern/KnowledgeBase/* resources/knowledgebase
 ```
 
 Make sure your `PYTHONPATH` is set to either 3.6 or 3.7 CPython versions. Once done, run the trainer.
@@ -40,3 +41,5 @@ python bottrainer.py
 Finally, check if these files exist:
 - `basic.data-00000-of-00001`
 - `basic.index`
+
+If they do, drop them over to `result`, and the server is ready to use.
