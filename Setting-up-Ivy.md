@@ -9,6 +9,8 @@ You will need [Python 3.6](https://python.org) and Ivy's Core dependencies, main
 
 To install the dependencies, just run `pip install -r requirements.txt`, and it will install the requirements automatically.
 
+The git clone doesn't come with submodules so you need to run `git submodule update --init` on Ivy's folder.
+
 ## Setting up
 
 Ivy will require you to "compile" the dataset into a model the program can use.
