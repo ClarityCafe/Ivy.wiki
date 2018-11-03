@@ -31,15 +31,6 @@ Copy Fern to Data inside `resources`.
 $ cp -vRf Fern/Corpus/* resources/corpus
 $ cp -vRf Fern/KnowledgeBase/* resources/knowledgebase
 ```
+Once done, run `setup.py`, and wait for a while. Training takes some time and computing power so don't use the computer if its running at high I/O.
 
-Make sure your `PYTHONPATH` is set to either 3.6 or 3.7 CPython versions. Once done, run the trainer.
-
-```
-cd chatbot
-python bottrainer.py
-```
-Finally, check if these files exist:
-- `basic.data-00000-of-00001`
-- `basic.index`
-
-If they do, drop them over to `result`, and the server is ready to use.
+If the Python script finishes, that means you've successfuly trained the AI!
