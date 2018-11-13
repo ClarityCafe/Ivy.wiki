@@ -7,6 +7,11 @@ You will need [Python 3.6](https://python.org) and Ivy's Core dependencies, main
  - `nltk`
  - [TensorFlow](https://tensorflow.org)
 
+You will also need the following:
+
+- Git Bash
+- Git
+
 To install the dependencies, just run `pip install -r requirements.txt`, and it will install the requirements automatically.
 
 The git clone doesn't come with ChatLearner, which is a submodule so you need to run `git submodule update --init` on Ivy's folder.
@@ -33,6 +38,6 @@ Copy Fern to Data inside `resources`.
 $ cp -vRf Fern/Corpus/* resources/corpus
 $ cp -vRf Fern/KnowledgeBase/* resources/knowledgebase
 ```
-Once done, run `setup.py`, and wait for a while. Training takes some time and computing power so don't use the computer if its running at high I/O.
+Once done, run `bash setup.sh`, and wait for a while. Training takes some time and computing power so don't use the computer if its running at high I/O.
 
 If the Python script finishes, that means you've successfuly trained the AI!
