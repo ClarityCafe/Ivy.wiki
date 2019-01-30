@@ -8,9 +8,6 @@ Here's some articles for you to get started:
 - [Setting up Ivy](https://github.com/ProjectMonika/Ivy/wiki/Setting-up-Ivy)
 - Using Ivy with Docker
 
-## Customizing Ivy
+## Running Ivy in Production
 
-Here you can find some articles on how you can customize Ivy for your needs
-
-- Launching with Authentication enabled
-- Making your own Dataset
+We suggest using `gunicorn` for running Ivy in scale, or use Kubernetes.
