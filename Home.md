@@ -11,3 +11,7 @@ Here's some articles for you to get started:
 ## Running Ivy in Production
 
 We suggest using `gunicorn` for running Ivy in scale, or use Kubernetes.
+
+## Integrating Ivy with your application
+
+You should write your own API wrapper for Ivy. the API reference is [here](https://github.com/ClarityCafe/Ivy/wiki/API-Reference)
